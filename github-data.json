@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:28:16.674Z",
+  "generatedAt": "2026-12-04T14:53:53.875Z",
   "publicRepos": 24,
   "repos": {
     "freshet": {
@@ -45,19 +45,19 @@
       }
     },
     "EMG_TQ_Modelling": {
-      "pushed_at": "2026-12-01T16:06:22Z",
-      "updated_at": "2026-11-30T04:53:08Z",
-      "language": "MATLAB",
+      "pushed_at": "2026-12-03T21:05:11Z",
+      "updated_at": "2026-12-03T22:05:01Z",
+      "language": "HTML",
       "languages": {
-        "MATLAB": 214988,
-        "Python": 209586,
-        "C++": 180425,
-        "TypeScript": 144911,
-        "C": 93487,
-        "Makefile": 18781,
+        "HTML": 1853025,
+        "MATLAB": 223912,
+        "Python": 217148,
+        "C++": 181582,
+        "TypeScript": 143704,
+        "C": 94877,
+        "Makefile": 18760,
         "CSS": 6103,
         "Shell": 3862,
-        "HTML": 1086,
         "Batchfile": 306
       }
     }
