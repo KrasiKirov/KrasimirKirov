@@ -1,18 +1,7 @@
 {
-  "generatedAt": "2026-12-10T22:50:39.069Z",
-  "publicRepos": 24,
+  "generatedAt": "2026-12-11T23:35:00.825Z",
+  "publicRepos": 23,
   "repos": {
-    "freshet": {
-      "pushed_at": "2026-10-05T15:57:10Z",
-      "updated_at": "2026-10-05T15:57:14Z",
-      "language": "Python",
-      "languages": {
-        "Python": 517650,
-        "PLpgSQL": 12739,
-        "Makefile": 5809,
-        "Shell": 2324
-      }
-    },
     "Loop": {
       "pushed_at": "2026-12-06T16:59:39Z",
       "updated_at": "2026-07-17T13:36:29Z",
